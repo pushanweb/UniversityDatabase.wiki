@@ -4,4 +4,4 @@
 
 
 ### Project Deliverables
-* https://github.com/pushanweb/UniversityDatabase/wiki/ER-Diagram
+* [ER Diagram](https://github.com/pushanweb/UniversityDatabase/wiki/ER-Diagram)
